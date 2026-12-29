@@ -19,6 +19,7 @@
 #define USB_DIR_IN  0x80
 
 /* Each USB report has 90 bytes*/
+#define RAZER_USB_TIMEOUT_MS 250
 #define RAZER_USB_REPORT_LEN 0x5A
 
 // LED STATE
